@@ -36,6 +36,7 @@ The Mac app needs macOS 13 or later. The first time, macOS blocks it: close the 
 - Pages, sections and notebooks have links that open them.
 - Flashcards are typed on the page, and a press turns one.
 - Your agents know your projects on every computer, and what you tell one is kept for the others.
+- Ori Notebook for Mac, in beta.
 
 Every version is in the [changelog](CHANGELOG.md).
 
