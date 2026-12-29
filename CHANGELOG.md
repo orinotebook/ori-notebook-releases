@@ -17,6 +17,7 @@
 - Pages, sections and notebooks have links that open them.
 - Flashcards are typed on the page, and a press turns one.
 - Your agents know your projects on every computer, and what you tell one is kept for the others.
+- Ori Notebook for Mac, in beta.
 
 ## [0.2.49](https://github.com/orinotebook/ori-notebook-releases/releases/tag/v0.2.49), December 27, 2026
 
