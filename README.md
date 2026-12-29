@@ -1,40 +1,39 @@
-# Ori Notebook releases
+# Ori Notebook
 
-Download and self-update artifacts for [Ori Notebook](https://orinotebook.com),
-the local-first notebook. Notes are plain Markdown files in a folder you own.
+[![Ori Notebook: the notebook for the agent era](https://www.orinotebook.com/og.png)](https://www.orinotebook.com)
 
-**The friendly download page is [orinotebook.com/download](https://orinotebook.com/download).**
-This repo is the artifact shelf behind it.
+Your notes, documents and databases in one place, as plain files in a folder you own. You and every AI agent you use work from the same pages.
 
-## Linux
+## Get Ori
 
-- Current Linux installers are under the [latest release](https://github.com/dor-sr/ori-notebook-releases/releases/latest).
-  Choose `Ori-Notebook-x86_64.AppImage` when it is listed; it is one portable file
-  and updates itself from inside the app.
-- A `.deb` for Debian and Ubuntu ships under
-  [Releases](https://github.com/dor-sr/ori-notebook-releases/releases); it updates by
-  installing the newer `.deb`.
+The newest version is **0.2.49**, from December 27, 2026.
 
-## Windows
+| For | Get it | Who updates it |
+| --- | --- | --- |
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9MXTRMV5XZ01) | The Store |
+| Linux | [Ori-Notebook-x86_64.AppImage](https://github.com/orinotebook/ori-notebook-releases/releases/latest/download/Ori-Notebook-x86_64.AppImage) | Ori, from inside the app |
+| Debian and Ubuntu | [Ori-Notebook-0.2.49-amd64.deb](https://github.com/orinotebook/ori-notebook-releases/releases/download/v0.2.49/Ori-Notebook-0.2.49-amd64.deb) | You, with the newer .deb |
+| Any browser, phones too | [app.orinotebook.com](https://app.orinotebook.com) | Always the latest |
 
-The clean install path is the **Microsoft Store** listing, which is signed and
-updates automatically. It is in certification now; the download page above will
-carry the Store link the moment it is live.
+## New in 0.2.49
 
-`Ori-Notebook-Setup-x64.exe` in the release assets is the app's **self-update
-artifact**. It is not code-signed, so a fresh install from it triggers the
-Windows SmartScreen warning. Installed copies of Ori Notebook fetch it silently
-as an in-app update, which is what it exists for. If you install from it anyway,
-that warning is the tradeoff; the Store install will not have it.
+- Word: boxes to tick, sorting, shapes, dates, a big first letter, bookmarks, page borders and colors.
+- Excel: tables that grow as you type, pivot tables, more charts, comment conversations, and printing with its own preview.
+- Old .doc, .xls, .ppt, .rtf and .odt files open as they look, and become today's Office files in one press.
+- A new presentation starts from a template with its words faint, ready to type over.
+- Quick notes are the same on every device, and a deleted one waits in Recently Deleted.
+- Record a talk or a call and each voice has its own color and name.
+- HTML pages keep what you put in them, and you can change a part by pressing it.
+- Locking a page is clearer, and Settings can unlock your keys and change the password.
+- Find looks inside charts, tables, diagrams and task lists, and every citation opens at its place.
+- When a page changed on two devices, you read both on the page, with the words that differ lit.
+- Ori and your notebook keep opposite sides: move one and the other gives way.
+- Your agents get what a job needs from your notes with the message, and hear when it changes.
 
-## macOS
+Every version is in the [changelog](CHANGELOG.md).
 
-Not built yet. It follows once the Windows release clears certification.
+## About this repo
 
-## Versions and updates
+It holds Ori's downloads and the list of what changed. Found a problem or want something? [Open an issue](https://github.com/orinotebook/ori-notebook-releases/issues).
 
-- Release-page URLs remain stable across versions. Direct artifact aliases work only
-  when that exact filename is attached to the latest release.
-- Installed apps check for updates on launch and every few hours, verify the
-  update signature, and show a "Restart to update" prompt.
-- Found a problem? [Open an issue](https://github.com/dor-sr/ori-notebook-releases/issues).
+Your agents can use Ori too: [Ori Notebook for agents](https://github.com/orinotebook/ori-plugins).
