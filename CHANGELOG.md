@@ -1,5 +1,15 @@
 # What changed in Ori Notebook
 
+## [0.2.52](https://github.com/orinotebook/ori-notebook-releases/releases/tag/v0.2.52), December 30, 2026
+
+- Agents have their own place. Say a job in one sentence, and one agent looks after it: it keeps a page for you, answers when you write, and can check at a set time.
+- It stays quiet unless something changed, and every change it makes has Undo.
+- Tell an agent a rule once, and it goes by it.
+- An agent can read what your other jobs report, and tell you only what needs you.
+- A routine reads and writes its own notebook, and nothing else.
+- On Linux, Ori stays light when it is left open all day.
+- A new row in a database always keeps the name you type.
+
 ## [0.2.51](https://github.com/orinotebook/ori-notebook-releases/releases/tag/v0.2.51), December 29, 2026
 
 - Ori is one card: move it to either side, or open it over the whole tab. It answers with your own tasks and tables.
