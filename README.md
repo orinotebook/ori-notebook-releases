@@ -11,9 +11,13 @@ The newest version is **0.2.52**, from December 30, 2026.
 | For | Get it | Who updates it |
 | --- | --- | --- |
 | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9MXTRMV5XZ01) | The Store |
+| Mac with an M1 chip or newer (beta) | [Ori-Notebook-Mac-Apple-silicon.dmg](https://github.com/orinotebook/ori-notebook-releases/releases/download/mac-beta/Ori-Notebook-Mac-Apple-silicon.dmg) | Ori, from inside the app |
+| Mac with an Intel chip (beta) | [Ori-Notebook-Mac-Intel.dmg](https://github.com/orinotebook/ori-notebook-releases/releases/download/mac-beta/Ori-Notebook-Mac-Intel.dmg) | Ori, from inside the app |
 | Linux | [Ori-Notebook-x86_64.AppImage](https://github.com/orinotebook/ori-notebook-releases/releases/latest/download/Ori-Notebook-x86_64.AppImage) | Ori, from inside the app |
 | Debian and Ubuntu | [Ori-Notebook-0.2.52-amd64.deb](https://github.com/orinotebook/ori-notebook-releases/releases/download/v0.2.52/Ori-Notebook-0.2.52-amd64.deb) | You, with the newer .deb |
 | Any browser, phones too | [app.orinotebook.com](https://app.orinotebook.com) | Always the latest |
+
+The Mac app needs macOS 13 or later. The first time, macOS blocks it: close the warning, without moving Ori to the Trash, then open System Settings, Privacy & Security, and press Open Anyway.
 
 ## New in 0.2.52
 
