@@ -1,5 +1,14 @@
 # What changed in Ori Notebook
 
+## [0.2.53](https://github.com/orinotebook/ori-notebook-releases/releases/tag/v0.2.53), December 31, 2026
+
+- Make any page your own template in one press. New shows it as a picture, on the phone too.
+- The / menu shows what each thing looks like before you add it.
+- Every file has a page of its own: see what is inside a .zip and take things out, turn a 3D model, look at AutoCAD, Keynote, Blender and camera files.
+- A recording opens as a page: who spoke, and words you press to hear.
+- What your agents know about you has its own place. What they save is kept whole, and what they forget has Undo.
+- Notices are quieter, and stay out of your way.
+
 ## [0.2.52](https://github.com/orinotebook/ori-notebook-releases/releases/tag/v0.2.52), December 30, 2026
 
 - Agents have their own place. Say a job in one sentence, and one agent looks after it: it keeps a page for you, answers when you write, and can check at a set time.
