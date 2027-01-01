@@ -1,5 +1,17 @@
 # What changed in Ori Notebook
 
+## [0.2.54](https://github.com/orinotebook/ori-notebook-releases/releases/tag/v0.2.54), January 1, 2027
+
+- Draw and write by hand anywhere in a page. Ori can turn your handwriting into typed words.
+- Use your notes in ChatGPT, Claude, Grok or any other agent: pick it, or send it one message. The ones on your computer are ready to use.
+- Tell an agent a new price, date or plan, and it replaces the old one on your page. You can undo it.
+- Make a chart on the page: type or paste the numbers, or draw one from a table.
+- A page shown inside another is the real page: tick it, write in it.
+- Tables widen before your words wrap, and their buttons appear next to the cells you select.
+- The task list in a page shows your week and takes a new task.
+- Hover over a link to preview the page.
+- Your agents and everything they do for you on a schedule are in one list.
+
 ## [0.2.53](https://github.com/orinotebook/ori-notebook-releases/releases/tag/v0.2.53), December 31, 2026
 
 - Make any page your own template in one press. New shows it as a picture, on the phone too.
