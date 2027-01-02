@@ -1,5 +1,18 @@
 # What changed in Ori Notebook
 
+## [0.2.55](https://github.com/orinotebook/ori-notebook-releases/releases/tag/v0.2.55), January 2, 2027
+
+- Tasks opens on a short list for today: your tasks, what is due and the next step of each plan. The rest waits in All tasks.
+- Make your own report in Plugins with levels, charts and checklists. Fill it in yourself, or let your agent do it.
+- Agents shows what you need to know and keeps the rest out of the way. Any app or agent can report to you with one private link.
+- The Graph shows all your notebooks at once. Zoom in to see sections, pages and their first words.
+- Give an event its color and calendar while you type it.
+- Fill in a weekly timetable, a calendar, a card or a quote with its source right on the page.
+- Quick notes is now at the foot of the left panel.
+- The timer is now a Pomodoro: a tomato ripens while you focus.
+- Write a footnote right at its number.
+- What you tell an agent about one person stays with that person.
+
 ## [0.2.54](https://github.com/orinotebook/ori-notebook-releases/releases/tag/v0.2.54), January 1, 2027
 
 - Draw and write by hand anywhere in a page. Ori can turn your handwriting into typed words.
