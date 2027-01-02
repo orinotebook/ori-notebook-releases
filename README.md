@@ -6,30 +6,27 @@ Your notes, documents and databases in one place, as plain files in a folder you
 
 ## Get Ori
 
-The newest version is **0.2.54**, from January 1, 2027.
+The newest version is **0.2.55**, from January 2, 2027.
 
 | For | Get it | Who updates it |
 | --- | --- | --- |
 | Windows | [Microsoft Store](https://apps.microsoft.com/detail/9MXTRMV5XZ01) | The Store |
-| Mac with an M1 chip or newer (beta) | [Ori-Notebook-Mac-Apple-silicon.dmg](https://github.com/orinotebook/ori-notebook-releases/releases/download/mac-beta/Ori-Notebook-Mac-Apple-silicon.dmg) | Ori, from inside the app |
-| Mac with an Intel chip (beta) | [Ori-Notebook-Mac-Intel.dmg](https://github.com/orinotebook/ori-notebook-releases/releases/download/mac-beta/Ori-Notebook-Mac-Intel.dmg) | Ori, from inside the app |
 | Linux | [Ori-Notebook-x86_64.AppImage](https://github.com/orinotebook/ori-notebook-releases/releases/latest/download/Ori-Notebook-x86_64.AppImage) | Ori, from inside the app |
-| Debian and Ubuntu | [Ori-Notebook-0.2.54-amd64.deb](https://github.com/orinotebook/ori-notebook-releases/releases/download/v0.2.54/Ori-Notebook-0.2.54-amd64.deb) | You, with the newer .deb |
+| Debian and Ubuntu | [Ori-Notebook-0.2.55-amd64.deb](https://github.com/orinotebook/ori-notebook-releases/releases/download/v0.2.55/Ori-Notebook-0.2.55-amd64.deb) | You, with the newer .deb |
 | Any browser, phones too | [app.orinotebook.com](https://app.orinotebook.com) | Always the latest |
 
-The Mac app needs macOS 13 or later. The first time, macOS blocks it: close the warning, without moving Ori to the Trash, then open System Settings, Privacy & Security, and press Open Anyway.
+## New in 0.2.55
 
-## New in 0.2.54
-
-- Draw and write by hand anywhere in a page. Ori can turn your handwriting into typed words.
-- Use your notes in ChatGPT, Claude, Grok or any other agent: pick it, or send it one message. The ones on your computer are ready to use.
-- Tell an agent a new price, date or plan, and it replaces the old one on your page. You can undo it.
-- Make a chart on the page: type or paste the numbers, or draw one from a table.
-- A page shown inside another is the real page: tick it, write in it.
-- Tables widen before your words wrap, and their buttons appear next to the cells you select.
-- The task list in a page shows your week and takes a new task.
-- Hover over a link to preview the page.
-- Your agents and everything they do for you on a schedule are in one list.
+- Tasks opens on a short list for today: your tasks, what is due and the next step of each plan. The rest waits in All tasks.
+- Make your own report in Plugins with levels, charts and checklists. Fill it in yourself, or let your agent do it.
+- Agents shows what you need to know and keeps the rest out of the way. Any app or agent can report to you with one private link.
+- The Graph shows all your notebooks at once. Zoom in to see sections, pages and their first words.
+- Give an event its color and calendar while you type it.
+- Fill in a weekly timetable, a calendar, a card or a quote with its source right on the page.
+- Quick notes is now at the foot of the left panel.
+- The timer is now a Pomodoro: a tomato ripens while you focus.
+- Write a footnote right at its number.
+- What you tell an agent about one person stays with that person.
 
 Every version is in the [changelog](CHANGELOG.md).
 
